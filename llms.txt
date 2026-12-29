@@ -1,0 +1,8 @@
+# mojo-molotov
+
+> The sites of mojo-molotov. For agents: this file and `/.well-known/ai-catalog.json` lead to the documentation of each project.
+
+## Ocarina
+
+- [The Melody of Ocarina](https://mojo-molotov.github.io/ocarina/melody/llms.txt): How to use Ocarina, a browser-testing framework for Python.
+- [The Symphony of Ocarina](https://mojo-molotov.github.io/ocarina/symphony/llms.txt): How Ocarina is built, and why.
