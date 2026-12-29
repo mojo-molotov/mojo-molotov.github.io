@@ -9,4 +9,4 @@
 
 ## Figatellultimate
 
-- [Figatellultimate](https://figatellultimate.vercel.app/en/llms.txt): A generator of typed MDX sites for Next.js. Work in progress: it changes often.
+- [Figatellultimate](https://figatellultimate.vercel.app/en/llms.txt): A generator of typed MDX sites for Next.js.

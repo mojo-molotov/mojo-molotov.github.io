@@ -37,7 +37,7 @@
       "displayName": "Figatellultimate",
       "type": "application/ai-catalog+json",
       "url": "https://figatellultimate.vercel.app/.well-known/ai-catalog.json",
-      "description": "A generator of typed MDX sites for Next.js: content, languages, search and llms.txt. Work in progress: it changes often.",
+      "description": "A generator of typed MDX sites for Next.js: content, languages, search and llms.txt.",
       "tags": ["figatellultimate", "nextjs", "mdx"],
       "representativeQueries": [
         "Create a figatellultimate site with a blog",
