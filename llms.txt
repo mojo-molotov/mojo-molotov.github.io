@@ -6,3 +6,7 @@
 
 - [The Melody of Ocarina](https://mojo-molotov.github.io/ocarina/melody/llms.txt): How to use Ocarina, a browser-testing framework for Python.
 - [The Symphony of Ocarina](https://mojo-molotov.github.io/ocarina/symphony/llms.txt): How Ocarina is built, and why.
+
+## Figatellultimate
+
+- [Figatellultimate](https://figatellultimate.vercel.app/en/llms.txt): A generator of typed MDX sites for Next.js. Work in progress: it changes often.

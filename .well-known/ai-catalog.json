@@ -31,6 +31,19 @@
         "Why does Ocarina refuse async/await?",
         "How do the repositories of the Ocarina ecosystem fit together?"
       ]
+    },
+    {
+      "identifier": "urn:air:mojo-molotov.github.io:figatellultimate",
+      "displayName": "Figatellultimate",
+      "type": "application/ai-catalog+json",
+      "url": "https://figatellultimate.vercel.app/.well-known/ai-catalog.json",
+      "description": "A generator of typed MDX sites for Next.js: content, languages, search and llms.txt. Work in progress: it changes often.",
+      "tags": ["figatellultimate", "nextjs", "mdx"],
+      "representativeQueries": [
+        "Create a figatellultimate site with a blog",
+        "Add a language to my figatellultimate site",
+        "Fix the errors that figatellultimate build reports"
+      ]
     }
   ]
 }
