@@ -8,6 +8,7 @@
     <title>mojo-molotov</title>
     <link rel="describedby" type="text/markdown" href="/llms.txt" />
     <link rel="ai-catalog" href="/.well-known/ai-catalog.json" />
+    <!-- The same style as https://mojo-molotov.github.io/ocarina/ (books/index.html in the ocarina repository): change both. -->
     <style>
       :root {
         --paper: #f6f6f4;
@@ -27,13 +28,9 @@
         box-sizing: border-box;
       }
       body {
-        margin: 0;
-        min-height: 100dvh;
-        display: grid;
-        align-content: center;
-        justify-content: center;
-        grid-template-columns: minmax(0, 34rem);
-        padding: 48px 24px;
+        max-width: calc(34rem + 48px);
+        margin: 0 auto;
+        padding: clamp(48px, 12vh, 120px) 24px 48px;
         background: var(--paper);
         color: var(--ink);
         font: 1.125rem/1.5 Charter, 'Bitstream Charter', Cambria, serif;
@@ -94,6 +91,9 @@
         color: inherit;
         text-underline-offset: 4px;
       }
+      footer > a {
+        margin-left: auto;
+      }
       footer a:hover {
         color: var(--ink);
       }
@@ -103,8 +103,7 @@
     <main>
       <h1>mojo-molotov</h1>
       <ul>
-        <li><a href="/ocarina/melody/"><strong>The Melody of Ocarina</strong><span>Test web apps in a real browser, with Python.</span></a></li>
-        <li><a href="/ocarina/symphony/"><strong>The Symphony of Ocarina</strong><span>How Ocarina is built, and why.</span></a></li>
+        <li><a href="/ocarina/"><strong>Ocarina</strong><span>Test web apps in a real browser, with Python.</span></a></li>
         <li><a href="https://figatellultimate.vercel.app/en"><strong>Figatellultimate</strong><span>Typed MDX sites for Next.js.</span></a></li>
       </ul>
     </main>
