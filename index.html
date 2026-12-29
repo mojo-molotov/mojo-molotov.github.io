@@ -28,13 +28,9 @@
         box-sizing: border-box;
       }
       body {
-        margin: 0;
-        min-height: 100dvh;
-        display: grid;
-        align-content: center;
-        justify-content: center;
-        grid-template-columns: minmax(0, 34rem);
-        padding: 48px 24px;
+        max-width: calc(34rem + 48px);
+        margin: 0 auto;
+        padding: clamp(48px, 12vh, 120px) 24px 48px;
         background: var(--paper);
         color: var(--ink);
         font: 1.125rem/1.5 Charter, 'Bitstream Charter', Cambria, serif;
@@ -94,6 +90,9 @@
       footer a {
         color: inherit;
         text-underline-offset: 4px;
+      }
+      footer > a {
+        margin-left: auto;
       }
       footer a:hover {
         color: var(--ink);
